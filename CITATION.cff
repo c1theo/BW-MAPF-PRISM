@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use BW-MAPF-PRISM or its verified MovingAI MAPF trajectory certificates, please cite this work."
+title: "BW-MAPF-PRISM: Conflict-Guided Multi-Neighborhood Causal LNS with Exact Small-Group Windowed CBS-SIPP on Official Monash MovingAI MAPF Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-26"
+url: "https://github.com/c1theo/BW-MAPF-PRISM"
+repository-code: "https://github.com/c1theo/BW-MAPF-PRISM"
+license: "MIT"
+keywords:
+  - Multi-Agent Path Finding
+  - MAPF
+  - MovingAI
+  - Large Neighborhood Search
+  - Safe-Interval Path Planning
+  - Conflict-Based Search
+  - C++20
